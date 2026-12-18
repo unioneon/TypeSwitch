@@ -20,7 +20,7 @@ Extract the [extension ZIP](https://github.com/unioneon/TypeSwitch/releases/late
 2. Click **Load unpacked** and select the folder containing `manifest.json`. If you downloaded the repository source, select its `extension` subfolder.
 3. Pin the **Тя** icon to your toolbar and refresh any open tabs. Keep the extracted folder in place.
 
-TypeSwitch follows your browser’s interface language. The screenshots show the Russian interface.
+**Tested in Yandex Browser.** All three screenshots below were taken in Yandex Browser with the Russian interface before the 1.2 release. Starting with 1.2, TypeSwitch follows your browser’s interface language.
 
 ## Cyrillic on YouTube
 
