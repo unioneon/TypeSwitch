@@ -1,0 +1,101 @@
+{
+  "title": {
+    "message": "TypeSwitch — fonts for websites"
+  },
+  "description": {
+    "message": "Choose local fonts for websites and use YouTube Marquee Cyr on YouTube."
+  },
+  "heading": {
+    "message": "Title weight"
+  },
+  "auto": {
+    "message": "Site default"
+  },
+  "get": {
+    "message": "Load from GitHub and apply"
+  },
+  "zip": {
+    "message": "Download ZIP to install on your computer ↗"
+  },
+  "rights": {
+    "message": "For non-commercial use only"
+  },
+  "source": {
+    "message": "Page font"
+  },
+  "hint": {
+    "message": "Based on the CSS styles of page text"
+  },
+  "system": {
+    "message": "System fonts"
+  },
+  "apply": {
+    "message": "Apply to tab"
+  },
+  "pin": {
+    "message": "Remember for this site"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "loading": {
+    "message": "Reading page…"
+  },
+  "search": {
+    "message": "Search by name"
+  },
+  "select": {
+    "message": "Choose a font"
+  },
+  "checksum": {
+    "message": "Checksum mismatch for"
+  },
+  "youtube": {
+    "message": "This mode is only available on YouTube."
+  },
+  "retry": {
+    "message": "Reload fonts from GitHub."
+  },
+  "savedSite": {
+    "message": "Saved for this site"
+  },
+  "saved": {
+    "message": "saved"
+  },
+  "temporary": {
+    "message": "until reload"
+  },
+  "scope": {
+    "message": "Changes only affect this site."
+  },
+  "failed": {
+    "message": "Could not apply."
+  },
+  "reopen": {
+    "message": "Reopen TypeSwitch on the target tab."
+  },
+  "empty": {
+    "message": "No matches"
+  },
+  "downloading": {
+    "message": "Downloading and verifying fonts…"
+  },
+  "network": {
+    "message": "Check your connection to GitHub."
+  },
+  "enable": {
+    "message": "Apply YouTube Marquee Cyr"
+  },
+  "denied": {
+    "message": "Site access was denied."
+  },
+  "openTab": {
+    "message": "Open a website or YouTube."
+  },
+  "all": {
+    "message": "All page text"
+  },
+  "restricted": {
+    "message": "TypeSwitch cannot access this page. Try a regular website."
+  }
+}

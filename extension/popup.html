@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>TypeSwitch</title>
+<link rel="stylesheet" href="popup.css">
+<header><img src="icon48.png" width="32" height="32" alt=""><strong>TypeSwitch</strong><small id="host"></small></header>
+<main hidden>
+<section id="yt" hidden>
+<div class="badge">YouTube</div><h1>YouTube Marquee Cyr</h1>
+<div class="row"><label for="weight" data-msg="heading">Title weight</label><select id="weight">
+<option value="" data-msg="auto">Site default</option>
+<option value="300">Light · 300</option><option value="400">Regular · 400</option>
+<option value="500" selected>Medium · 500</option><option value="600">SemiBold · 600</option>
+<option value="700">Bold · 700</option><option value="800">ExtraBold · 800</option>
+</select></div>
+<button id="marquee" data-msg="get">Load from GitHub and apply</button>
+<a href="https://github.com/unioneon/YouTube-Marquee-Cyr/releases/latest/download/YouTubeMarqueeCyr-6-TTF.zip" target="_blank" rel="noopener noreferrer" data-msg="zip">Download ZIP to install on your computer ↗</a>
+<small data-msg="rights">For non-commercial use only</small>
+</section>
+<label for="source" data-msg="source">Page font</label>
+<select id="source"></select>
+<small data-msg="hint">Based on the CSS styles of page text</small>
+<div class="row"><label for="search" data-msg="system">System fonts</label><small id="count"></small></div>
+<input id="search" type="search" placeholder="Search by name" autocomplete="off">
+<select id="fonts" size="5" aria-label="Choose a font"></select>
+<div id="sample">TEST ТЕСТ · IOS ИОС 27.3</div>
+<button id="apply" data-msg="apply">Apply to tab</button>
+<div class="row"><button id="pin" data-msg="pin">Remember for this site</button><button id="reset" data-msg="reset">Reset</button></div>
+</main>
+<footer aria-live="polite" id="status" data-msg="loading">Reading page…</footer>
+<script src="assets.js"></script><script src="popup.js"></script>
+</html>

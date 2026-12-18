@@ -1,0 +1,101 @@
+{
+  "title": {
+    "message": "TypeSwitch — шрифты для сайтов"
+  },
+  "description": {
+    "message": "Выбирайте локальные шрифты для сайтов и включайте YouTube Marquee Cyr на YouTube."
+  },
+  "heading": {
+    "message": "Заголовок"
+  },
+  "auto": {
+    "message": "Как на сайте"
+  },
+  "get": {
+    "message": "Загрузить с GitHub и включить"
+  },
+  "zip": {
+    "message": "Скачать ZIP для установки в систему ↗"
+  },
+  "rights": {
+    "message": "Только для некоммерческого использования"
+  },
+  "source": {
+    "message": "Шрифт на странице"
+  },
+  "hint": {
+    "message": "Список по стилям текста на странице"
+  },
+  "system": {
+    "message": "Системные шрифты"
+  },
+  "apply": {
+    "message": "Применить к вкладке"
+  },
+  "pin": {
+    "message": "Запомнить для сайта"
+  },
+  "reset": {
+    "message": "Сбросить"
+  },
+  "loading": {
+    "message": "Проверяю страницу…"
+  },
+  "search": {
+    "message": "Поиск по названию"
+  },
+  "select": {
+    "message": "Выберите шрифт"
+  },
+  "checksum": {
+    "message": "Не совпала контрольная сумма"
+  },
+  "youtube": {
+    "message": "Режим доступен только на YouTube."
+  },
+  "retry": {
+    "message": "Загрузите комплект с GitHub ещё раз."
+  },
+  "savedSite": {
+    "message": "Сохранено для сайта"
+  },
+  "saved": {
+    "message": "сохранено"
+  },
+  "temporary": {
+    "message": "до перезагрузки"
+  },
+  "scope": {
+    "message": "Изменения действуют только на выбранном сайте."
+  },
+  "failed": {
+    "message": "Не удалось применить."
+  },
+  "reopen": {
+    "message": "Откройте расширение заново на нужной вкладке."
+  },
+  "empty": {
+    "message": "Не найдено"
+  },
+  "downloading": {
+    "message": "Загрузка и проверка шрифтов…"
+  },
+  "network": {
+    "message": "Проверьте соединение с GitHub."
+  },
+  "enable": {
+    "message": "Включить YouTube Marquee Cyr"
+  },
+  "denied": {
+    "message": "Разрешение на сайт не выдано."
+  },
+  "openTab": {
+    "message": "Откройте обычную веб-страницу или YouTube."
+  },
+  "all": {
+    "message": "Весь текст страницы"
+  },
+  "restricted": {
+    "message": "Эта страница недоступна расширению. Откройте обычный сайт и повторите."
+  }
+}
